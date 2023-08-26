@@ -1,5 +1,7 @@
 # Setup and Installation
 
+**DOWNLOAD VLCLIPPER [HERE](https://github.com/vunderscorei/VLClipper/releases)**
+
 VLClipper relies on the installation of three programs on your computer in order to operate:
 - **[VLC](https://www.videolan.org/vlc/)**: The popular media player, and what's used to playback the DVDs.
 - **[HandBrakeCLI](https://handbrake.fr/downloads2.php)**: Video transcoder used to make the files. Note that this command-line version is **not** the same as regular HandBrake.
