@@ -1,9 +1,9 @@
 # Welcome to the VLClipper wiki!
 
-To download the pre-compiled program, head over to [releases](https://github.com/vunderscorei/VLClipper/releases).
+To download the pre-compiled program, head over to [Releases](https://github.com/vunderscorei/VLClipper/releases).
 
-If you'd rather compile VLClipper yourself, head over to compiling.
+If you'd rather compile VLClipper yourself, head over to [Compiling](https://github.com/vunderscorei/VLClipper/wiki/Compiling).
 
-To learn how to get VLClipper running on your system, head over to setup.
+To learn how to get VLClipper running on your system, head over to Setup.
 
-To learn the ins and outs of VLClipper, head over to usage.
+To learn the ins and outs of VLClipper, head over to Usage.
