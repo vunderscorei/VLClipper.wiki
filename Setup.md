@@ -7,6 +7,9 @@ VLClipper relies on the installation of three programs on your computer in order
 
 VLClipper needs the location of VLC and HandBrakeCLI on your system inputted in the settings pane before you can use it, but each OS handles these slightly differently, so scroll down to the relevant section for your setup.
 
+<img width="494" alt="Settings" src="https://github.com/vunderscorei/VLClipper/assets/101879119/593e27ad-d071-49de-b3d7-0e99a860070c">
+
+
 ## Windows
 ### VLC
 Download and install VLC from [this link](https://www.videolan.org/vlc/download-windows.html). By default, it will install to `C:\Program Files\VideoLAN\VLC\vlc.exe`.
