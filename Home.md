@@ -6,4 +6,4 @@ If you'd rather compile VLClipper yourself, head over to [Compiling](https://git
 
 To learn how to get VLClipper running on your system, head over to [Setup](https://github.com/vunderscorei/VLClipper/wiki/Setup).
 
-To learn the ins and outs of VLClipper, head over to Usage.
+To learn the ins and outs of VLClipper, head over to [Usage](https://github.com/vunderscorei/VLClipper/wiki/Usage).
